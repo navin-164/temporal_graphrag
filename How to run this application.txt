@@ -5,3 +5,6 @@ uvicorn api.main:app --reload
 
 After conda activate temporal_rag:
 streamlit run frontend/app.py
+
+Our Graph-Rag project is located on: 
+E:\DA_Classes\semester 3\project work\review 1\temporal_graphrag>

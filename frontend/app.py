@@ -108,10 +108,10 @@ def render_knowledge_graph(sources: list[dict]) -> None:
         net.add_node(source["arxiv_id"], label=source["arxiv_id"], value=source["score"] * 50 + 10)
     for citing, cited in edges:
         net.add_edge(citing, cited)
-
+        
     net.save_graph("kg_view.html")
     with open("kg_view.html", "r", encoding="utf-8") as f:
-        st.iframe(src_doc=f.read(), height=520)
+        st.iframe(f.read(), height=520)
 
     if not edges:
         st.caption("No direct citation links found among these specific sources — nodes shown without edges.")
